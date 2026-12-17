@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+relatorio.json
+alertas.csv
+*.log
+!samples/*.log
